@@ -1,0 +1,3405 @@
+{
+  "project": "丰川测试 (TogawaTest)",
+  "repo": "https://github.com/cbtq/TogawaTest",
+  "updated": "2026-12-06",
+  "refs": {
+    "sakiko": {
+      "file": "../Sakiko/丰川祥子.png",
+      "size": [
+        720,
+        405
+      ]
+    },
+    "character": {
+      "file": "../Character/丰川祥子人设图.png",
+      "size": [
+        5428,
+        7680
+      ]
+    },
+    "gesture": {
+      "file": "../Gesture/千早爱音手势图.png",
+      "size": [
+        474,
+        406
+      ]
+    },
+    "arch_exterior": {
+      "file": "../Architecture/白天外观.jpg",
+      "size": [
+        600,
+        337
+      ]
+    },
+    "arch_kitchen": {
+      "file": "../Architecture/厨房图.jpg",
+      "size": [
+        600,
+        337
+      ]
+    },
+    "arch_wide": {
+      "file": "../Architecture/室内广角.jpg",
+      "size": [
+        600,
+        337
+      ]
+    },
+    "arch_entrance": {
+      "file": "../Architecture/玄关处祥子.jpg",
+      "size": [
+        600,
+        337
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "q2",
+      "title": "题2：丰川祥子 SVG 描图",
+      "subtitle": "原图比例 16:9（720×405）· 相近比例已还原至 16:9",
+      "layout": "grid",
+      "columns": 4,
+      "cell_aspect": 1.7777777777777777,
+      "refs": [
+        {
+          "label": "原图（丰川祥子）",
+          "ref": "sakiko"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_gpt-5.6-sol",
+          "model": "GPT 5.6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q2/01_gpt-5.6-sol.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            0,
+            0,
+            219,
+            124
+          ],
+          "orig_size": [
+            219,
+            124
+          ],
+          "final_size": [
+            220,
+            124
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "02_opus-5",
+          "model": "Opus 5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q2/02_opus-5.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            220,
+            1,
+            469,
+            128
+          ],
+          "orig_size": [
+            249,
+            127
+          ],
+          "final_size": [
+            249,
+            140
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "03_kimi-k3",
+          "model": "Kimi K3",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q2/03_kimi-k3.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            470,
+            3,
+            692,
+            127
+          ],
+          "orig_size": [
+            222,
+            124
+          ],
+          "final_size": [
+            222,
+            125
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "04_deepseek-v4-flash",
+          "model": "DeepSeek V4 Flash 正式版",
+          "harness": "",
+          "effort": "",
+          "note": "有提示",
+          "author": "",
+          "file": "items/q2/04_deepseek-v4-flash.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            694,
+            0,
+            940,
+            134
+          ],
+          "orig_size": [
+            246,
+            134
+          ],
+          "final_size": [
+            246,
+            138
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "05_deepseek-v4-pro",
+          "model": "DeepSeek V4 Pro 正式版",
+          "harness": "",
+          "effort": "",
+          "note": "有提示",
+          "author": "",
+          "file": "items/q2/05_deepseek-v4-pro.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            942,
+            0,
+            1185,
+            142
+          ],
+          "orig_size": [
+            243,
+            142
+          ],
+          "final_size": [
+            252,
+            142
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "06_deepseek-v4.1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "harness": "DSH",
+          "effort": "Max",
+          "note": "有提示",
+          "author": "",
+          "file": "items/q2/06_deepseek-v4.1-flash.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            1189,
+            3,
+            1433,
+            140
+          ],
+          "orig_size": [
+            244,
+            137
+          ],
+          "final_size": [
+            244,
+            137
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "07_mimo-v2.6-pro",
+          "model": "MiMo V2.6 Pro",
+          "harness": "MiMo Desktop",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q2/07_mimo-v2.6-pro.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            1,
+            176,
+            276,
+            332
+          ],
+          "orig_size": [
+            275,
+            156
+          ],
+          "final_size": [
+            277,
+            156
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "08_mimo-v2.6-flash",
+          "model": "MiMo V2.6 Flash",
+          "harness": "MiMo Desktop",
+          "effort": "",
+          "note": "有提示",
+          "author": "",
+          "file": "items/q2/08_mimo-v2.6-flash.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            280,
+            176,
+            548,
+            331
+          ],
+          "orig_size": [
+            268,
+            155
+          ],
+          "final_size": [
+            276,
+            155
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "09_m3.1-flash-preview",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q2/09_m3.1-flash-preview.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            553,
+            177,
+            817,
+            331
+          ],
+          "orig_size": [
+            264,
+            154
+          ],
+          "final_size": [
+            274,
+            154
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "10_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q2/10_m3.1-flash.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            820,
+            180,
+            1091,
+            335
+          ],
+          "orig_size": [
+            271,
+            155
+          ],
+          "final_size": [
+            276,
+            155
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "11_kimi-k3.1-pro-jinjie",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q2/11_kimi-k3.1-pro-jinjie.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            1095,
+            181,
+            1369,
+            335
+          ],
+          "orig_size": [
+            274,
+            154
+          ],
+          "final_size": [
+            274,
+            154
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "12_kimi-k3.1-pro-jizhi",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "极致",
+          "note": "有提示",
+          "author": "",
+          "file": "items/q2/12_kimi-k3.1-pro-jizhi.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            4,
+            380,
+            276,
+            541
+          ],
+          "orig_size": [
+            272,
+            161
+          ],
+          "final_size": [
+            286,
+            161
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "13_gpt-6.1-terra",
+          "model": "GPT 6.1 Terra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q2/13_gpt-6.1-terra.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            279,
+            379,
+            571,
+            546
+          ],
+          "orig_size": [
+            292,
+            167
+          ],
+          "final_size": [
+            297,
+            167
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "14_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q2/14_hy4.png",
+          "source": "题2-2026年12月6日.png",
+          "crop_box": [
+            576,
+            388,
+            833,
+            528
+          ],
+          "orig_size": [
+            257,
+            140
+          ],
+          "final_size": [
+            257,
+            145
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "15_gemini-4-carbon",
+          "model": "Gemini 4 Carbon",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q2/15_gemini-4-carbon.png",
+          "source": "题2-Carbon @栖于永夜.png",
+          "crop_box": null,
+          "orig_size": [
+            720,
+            405
+          ],
+          "final_size": [
+            720,
+            405
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "16_fable-5.2",
+          "model": "Fable 5.2",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q2/16_fable-5.2.png",
+          "source": "题2-Fable 5.2 @栖于永夜.png",
+          "crop_box": null,
+          "orig_size": [
+            718,
+            404
+          ],
+          "final_size": [
+            718,
+            404
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "17_openpangu-2.1-pro",
+          "model": "OpenPangu 2.1 Pro",
+          "harness": "CodeArts",
+          "effort": "",
+          "note": "",
+          "author": "@kk-ka",
+          "file": "items/q2/17_openpangu-2.1-pro.jpg",
+          "source": "题2-openpangu-2.1-pro CodeArts @kk-ka.jpg",
+          "crop_box": null,
+          "orig_size": [
+            654,
+            893
+          ],
+          "final_size": [
+            654,
+            893
+          ],
+          "ratio_aligned": false
+        }
+      ],
+      "summary_file": "summary/题2-SVG描图-对比图.png"
+    },
+    {
+      "id": "q3",
+      "title": "题3：丰川祥子数学函数描图",
+      "subtitle": "原图比例 16:9（720×405）· 相近比例已还原至 16:9",
+      "layout": "grid",
+      "columns": 4,
+      "cell_aspect": 1.7777777777777777,
+      "refs": [
+        {
+          "label": "原图（丰川祥子）",
+          "ref": "sakiko"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_deepseek-v4",
+          "model": "DeepSeek V4",
+          "harness": "DSH",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q3/01_deepseek-v4.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            112,
+            74,
+            1439,
+            844
+          ],
+          "orig_size": [
+            1327,
+            770
+          ],
+          "final_size": [
+            1369,
+            770
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "02_opus-5",
+          "model": "Opus 5",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q3/02_opus-5.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1449,
+            97,
+            2737,
+            833
+          ],
+          "orig_size": [
+            1288,
+            736
+          ],
+          "final_size": [
+            1308,
+            736
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "03_gpt-5.6-sol",
+          "model": "GPT 5.6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/03_gpt-5.6-sol.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            2804,
+            147,
+            4102,
+            857
+          ],
+          "orig_size": [
+            1298,
+            710
+          ],
+          "final_size": [
+            1298,
+            730
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "04_fable-5.1",
+          "model": "Fable 5.1",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/04_fable-5.1.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            4133,
+            149,
+            5296,
+            857
+          ],
+          "orig_size": [
+            1163,
+            708
+          ],
+          "final_size": [
+            1259,
+            708
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "05_gemini-3.8-flash",
+          "model": "Gemini 3.8 Flash",
+          "harness": "Antigravity",
+          "effort": "high",
+          "note": "",
+          "author": "",
+          "file": "items/q3/05_gemini-3.8-flash.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            153,
+            1145,
+            1329,
+            1889
+          ],
+          "orig_size": [
+            1176,
+            744
+          ],
+          "final_size": [
+            1323,
+            744
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "06_gpt-6-astra",
+          "model": "GPT 6 Astra",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/06_gpt-6-astra.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1432,
+            1106,
+            2930,
+            1982
+          ],
+          "orig_size": [
+            1498,
+            876
+          ],
+          "final_size": [
+            1557,
+            876
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "07_deepseek-v4.1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "harness": "DSH",
+          "effort": "Max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/07_deepseek-v4.1-flash.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            2961,
+            1081,
+            4553,
+            1985
+          ],
+          "orig_size": [
+            1592,
+            904
+          ],
+          "final_size": [
+            1607,
+            904
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "08_mimo-v2.6-pro",
+          "model": "MiMo V2.6 Pro",
+          "harness": "MiMo Desktop",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q3/08_mimo-v2.6-pro.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            175,
+            2281,
+            1170,
+            2985
+          ],
+          "orig_size": [
+            995,
+            704
+          ],
+          "final_size": [
+            995,
+            704
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "09_gpt-6-sol",
+          "model": "GPT 6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/09_gpt-6-sol.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1350,
+            2137,
+            2753,
+            3000
+          ],
+          "orig_size": [
+            1403,
+            863
+          ],
+          "final_size": [
+            1534,
+            863
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "10_gpt-6-luna",
+          "model": "GPT 6 Luna",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/10_gpt-6-luna.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            2921,
+            2137,
+            4435,
+            3016
+          ],
+          "orig_size": [
+            1514,
+            879
+          ],
+          "final_size": [
+            1563,
+            879
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "11_opus-5.5",
+          "model": "Opus 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/11_opus-5.5.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            56,
+            3296,
+            1856,
+            4308
+          ],
+          "orig_size": [
+            1800,
+            1012
+          ],
+          "final_size": [
+            1800,
+            1012
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "12_m3.1-flash-preview-default",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q3/12_m3.1-flash-preview-default.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1940,
+            3227,
+            3279,
+            4283
+          ],
+          "orig_size": [
+            1339,
+            1056
+          ],
+          "final_size": [
+            1339,
+            1056
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "13_m3.1-flash-preview-max",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/13_m3.1-flash-preview-max.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            3419,
+            3334,
+            4650,
+            4312
+          ],
+          "orig_size": [
+            1231,
+            978
+          ],
+          "final_size": [
+            1231,
+            978
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "14_sonnet-5.5",
+          "model": "Sonnet 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/14_sonnet-5.5.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            32,
+            4521,
+            1705,
+            5505
+          ],
+          "orig_size": [
+            1673,
+            984
+          ],
+          "final_size": [
+            1749,
+            984
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "15_gpt-6.1-sol",
+          "model": "GPT 6.1 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/15_gpt-6.1-sol.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1744,
+            4592,
+            2923,
+            5402
+          ],
+          "orig_size": [
+            1179,
+            810
+          ],
+          "final_size": [
+            1179,
+            810
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "16_gemini-4-argon",
+          "model": "Gemini 4 Argon",
+          "harness": "网页端 Task模式",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q3/16_gemini-4-argon.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            3072,
+            4576,
+            4672,
+            5476
+          ],
+          "orig_size": [
+            1600,
+            900
+          ],
+          "final_size": [
+            1600,
+            900
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "17_deepseek-v41-flash-1017",
+          "model": "DeepSeek-V41-Flash-1017",
+          "harness": "DSH 2.0",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q3/17_deepseek-v41-flash-1017.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            9,
+            5729,
+            1793,
+            6777
+          ],
+          "orig_size": [
+            1784,
+            1048
+          ],
+          "final_size": [
+            1863,
+            1048
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "18_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q3/18_m3.1-flash.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1865,
+            5745,
+            3041,
+            6457
+          ],
+          "orig_size": [
+            1176,
+            712
+          ],
+          "final_size": [
+            1266,
+            712
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "19_kimi-k3.1-pro",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q3/19_kimi-k3.1-pro.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            3097,
+            5780,
+            4486,
+            6617
+          ],
+          "orig_size": [
+            1389,
+            837
+          ],
+          "final_size": [
+            1488,
+            837
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "20_gpt-6.1-terra",
+          "model": "GPT 6.1 Terra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q3/20_gpt-6.1-terra.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            64,
+            7086,
+            1251,
+            7735
+          ],
+          "orig_size": [
+            1187,
+            649
+          ],
+          "final_size": [
+            1187,
+            668
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "21_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q3/21_hy4.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1323,
+            7118,
+            2339,
+            7715
+          ],
+          "orig_size": [
+            1016,
+            597
+          ],
+          "final_size": [
+            1061,
+            597
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "22_fable-5.2",
+          "model": "Fable 5.2",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q3/22_fable-5.2.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            2460,
+            6970,
+            3860,
+            7777
+          ],
+          "orig_size": [
+            1400,
+            807
+          ],
+          "final_size": [
+            1435,
+            807
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "23_gemini-4-carbon",
+          "model": "Gemini 4 Carbon",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q3/23_gemini-4-carbon.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            3905,
+            7063,
+            4996,
+            7707
+          ],
+          "orig_size": [
+            1091,
+            644
+          ],
+          "final_size": [
+            1145,
+            644
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "24_gpt-6.2-sol",
+          "model": "GPT 6.2 Sol",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@吕雷达",
+          "file": "items/q3/24_gpt-6.2-sol.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            25,
+            8025,
+            1121,
+            8649
+          ],
+          "orig_size": [
+            1096,
+            624
+          ],
+          "final_size": [
+            1109,
+            624
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "25_gpt-6.2-astra",
+          "model": "GPT 6.2 Astra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@吕雷达",
+          "file": "items/q3/25_gpt-6.2-astra.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            1184,
+            7860,
+            2437,
+            8717
+          ],
+          "orig_size": [
+            1253,
+            857
+          ],
+          "final_size": [
+            1253,
+            857
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "26_glm-5.4",
+          "model": "GLM 5.4",
+          "harness": "ZCode",
+          "effort": "最高",
+          "note": "",
+          "author": "",
+          "file": "items/q3/26_glm-5.4.png",
+          "source": "题3-2026年12月6日.png",
+          "crop_box": [
+            2537,
+            8033,
+            3585,
+            8673
+          ],
+          "orig_size": [
+            1048,
+            640
+          ],
+          "final_size": [
+            1138,
+            640
+          ],
+          "ratio_aligned": true
+        },
+        {
+          "id": "27_minimax-m4",
+          "model": "MiniMax M4",
+          "harness": "MiniMax Code",
+          "effort": "xhigh",
+          "note": "无顾问",
+          "author": "",
+          "file": "items/q3/27_minimax-m4.png",
+          "source": "2026年12月6日-minimax-m4/题3丰川祥子_函数曲线.svg",
+          "crop_box": null,
+          "orig_size": [
+            1440,
+            810
+          ],
+          "final_size": [
+            1440,
+            810
+          ],
+          "ratio_aligned": false
+        }
+      ],
+      "summary_file": "summary/题3-函数描图-对比图.png"
+    },
+    {
+      "id": "q4",
+      "title": "题4：丰川祥子 3D 人物建模",
+      "subtitle": "保留各模型原始截图比例 · 统一网格对齐展示",
+      "layout": "grid",
+      "columns": 5,
+      "cell_aspect": 0.62,
+      "refs": [
+        {
+          "label": "原图（丰川祥子人设图）",
+          "ref": "character"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_gpt-5.6-sol",
+          "model": "GPT 5.6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q4/01_gpt-5.6-sol.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            0,
+            0,
+            218,
+            255
+          ],
+          "orig_size": [
+            218,
+            255
+          ],
+          "final_size": [
+            218,
+            255
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "02_deepseek-v4-pro-claudecode",
+          "model": "DeepSeek V4 Pro",
+          "harness": "Claude Code",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q4/02_deepseek-v4-pro-claudecode.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            221,
+            9,
+            417,
+            243
+          ],
+          "orig_size": [
+            196,
+            234
+          ],
+          "final_size": [
+            196,
+            234
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "03_deepseek-v4-pro-dsh",
+          "model": "DeepSeek V4 Pro",
+          "harness": "DSH",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q4/03_deepseek-v4-pro-dsh.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            425,
+            14,
+            615,
+            242
+          ],
+          "orig_size": [
+            190,
+            228
+          ],
+          "final_size": [
+            190,
+            228
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "04_gemini-3.8-flash",
+          "model": "Gemini 3.8 Flash",
+          "harness": "Antigravity",
+          "effort": "high",
+          "note": "",
+          "author": "",
+          "file": "items/q4/04_gemini-3.8-flash.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            621,
+            7,
+            775,
+            253
+          ],
+          "orig_size": [
+            154,
+            246
+          ],
+          "final_size": [
+            154,
+            246
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "05_fable-5.1",
+          "model": "Fable 5.1",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/05_fable-5.1.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            784,
+            5,
+            950,
+            253
+          ],
+          "orig_size": [
+            166,
+            248
+          ],
+          "final_size": [
+            166,
+            248
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "06_gpt-6-astra",
+          "model": "GPT 6 Astra",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q4/06_gpt-6-astra.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            958,
+            7,
+            1135,
+            255
+          ],
+          "orig_size": [
+            177,
+            248
+          ],
+          "final_size": [
+            177,
+            248
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "07_deepseek-v4.1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "harness": "DSH",
+          "effort": "Max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/07_deepseek-v4.1-flash.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            1136,
+            3,
+            1325,
+            255
+          ],
+          "orig_size": [
+            189,
+            252
+          ],
+          "final_size": [
+            189,
+            252
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "08_mimo-v2.6-pro",
+          "model": "MiMo V2.6 Pro",
+          "harness": "MiMo Desktop",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q4/08_mimo-v2.6-pro.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            0,
+            296,
+            213,
+            582
+          ],
+          "orig_size": [
+            213,
+            286
+          ],
+          "final_size": [
+            213,
+            286
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "09_gpt-6-sol",
+          "model": "GPT 6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q4/09_gpt-6-sol.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            221,
+            314,
+            430,
+            578
+          ],
+          "orig_size": [
+            209,
+            264
+          ],
+          "final_size": [
+            209,
+            264
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "10_opus-5.5",
+          "model": "Opus 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/10_opus-5.5.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            430,
+            306,
+            627,
+            655
+          ],
+          "orig_size": [
+            197,
+            349
+          ],
+          "final_size": [
+            197,
+            349
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "11_m3.1-flash-preview",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q4/11_m3.1-flash-preview.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            628,
+            331,
+            814,
+            672
+          ],
+          "orig_size": [
+            186,
+            341
+          ],
+          "final_size": [
+            186,
+            341
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "12_sonnet-5.5",
+          "model": "Sonnet 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/12_sonnet-5.5.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            826,
+            294,
+            1013,
+            669
+          ],
+          "orig_size": [
+            187,
+            375
+          ],
+          "final_size": [
+            187,
+            375
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "13_gpt-6.1-sol",
+          "model": "GPT 6.1 Sol",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/13_gpt-6.1-sol.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            1015,
+            309,
+            1185,
+            617
+          ],
+          "orig_size": [
+            170,
+            308
+          ],
+          "final_size": [
+            170,
+            308
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "14_gemini-4-argon",
+          "model": "Gemini 4 Argon",
+          "harness": "网页端 Task模式",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q4/14_gemini-4-argon.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            1189,
+            313,
+            1437,
+            613
+          ],
+          "orig_size": [
+            248,
+            300
+          ],
+          "final_size": [
+            248,
+            300
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "15_deepseek-v41-flash-1017",
+          "model": "DeepSeek-V41-Flash-1017",
+          "harness": "DSH 2.0",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q4/15_deepseek-v41-flash-1017.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            0,
+            671,
+            224,
+            1098
+          ],
+          "orig_size": [
+            224,
+            427
+          ],
+          "final_size": [
+            224,
+            427
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "16_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q4/16_m3.1-flash.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            239,
+            696,
+            461,
+            1095
+          ],
+          "orig_size": [
+            222,
+            399
+          ],
+          "final_size": [
+            222,
+            399
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "17_kimi-k3.1-pro",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q4/17_kimi-k3.1-pro.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            467,
+            724,
+            724,
+            1100
+          ],
+          "orig_size": [
+            257,
+            376
+          ],
+          "final_size": [
+            257,
+            376
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "18_gpt-6.1-terra",
+          "model": "GPT 6.1 Terra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q4/18_gpt-6.1-terra.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            725,
+            724,
+            958,
+            1094
+          ],
+          "orig_size": [
+            233,
+            370
+          ],
+          "final_size": [
+            233,
+            370
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "19_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q4/19_hy4.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            965,
+            716,
+            1172,
+            1093
+          ],
+          "orig_size": [
+            207,
+            377
+          ],
+          "final_size": [
+            207,
+            377
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "20_fable-5.2",
+          "model": "Fable 5.2",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q4/20_fable-5.2.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            1187,
+            674,
+            1392,
+            1192
+          ],
+          "orig_size": [
+            205,
+            518
+          ],
+          "final_size": [
+            205,
+            518
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "21_gpt-6.2-sol",
+          "model": "GPT 6.2 Sol",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@吕雷达",
+          "file": "items/q4/21_gpt-6.2-sol.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            3,
+            1227,
+            263,
+            1678
+          ],
+          "orig_size": [
+            260,
+            451
+          ],
+          "final_size": [
+            260,
+            451
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "22_gpt-6.2-astra",
+          "model": "GPT 6.2 Astra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@吕雷达",
+          "file": "items/q4/22_gpt-6.2-astra.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            265,
+            1196,
+            554,
+            1691
+          ],
+          "orig_size": [
+            289,
+            495
+          ],
+          "final_size": [
+            289,
+            495
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "23_glm-5.4",
+          "model": "GLM 5.4",
+          "harness": "ZCode",
+          "effort": "最高",
+          "note": "",
+          "author": "",
+          "file": "items/q4/23_glm-5.4.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            560,
+            1209,
+            839,
+            1692
+          ],
+          "orig_size": [
+            279,
+            483
+          ],
+          "final_size": [
+            279,
+            483
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "24_openpangu-2.1-pro",
+          "model": "OpenPangu 2.1 Pro",
+          "harness": "CodeArts",
+          "effort": "",
+          "note": "",
+          "author": "@kk-ka",
+          "file": "items/q4/24_openpangu-2.1-pro.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            849,
+            1299,
+            1229,
+            1579
+          ],
+          "orig_size": [
+            380,
+            280
+          ],
+          "final_size": [
+            380,
+            280
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "25_step-5",
+          "model": "Step 5",
+          "harness": "WorkBuddy",
+          "effort": "高 300k",
+          "note": "",
+          "author": "",
+          "file": "items/q4/25_step-5.png",
+          "source": "题4-2026年12月6日.png",
+          "crop_box": [
+            7,
+            1775,
+            273,
+            2208
+          ],
+          "orig_size": [
+            266,
+            433
+          ],
+          "final_size": [
+            266,
+            433
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "26_minimax-m4",
+          "model": "MiniMax M4",
+          "harness": "WorkBuddy",
+          "effort": "高 1m",
+          "note": "",
+          "author": "",
+          "file": "items/q4/26_minimax-m4.png",
+          "source": "2026年12月6日-minimax-m4/题4人设建模.png",
+          "crop_box": null,
+          "orig_size": [
+            545,
+            721
+          ],
+          "final_size": [
+            545,
+            721
+          ],
+          "ratio_aligned": false
+        }
+      ],
+      "summary_file": "summary/题4-3D人物建模-对比图.png"
+    },
+    {
+      "id": "q5-1",
+      "title": "题5-1：丰川祥子住所建筑平面设计图",
+      "subtitle": "保留各模型原始成图比例 · 顶部为四视角动画原图",
+      "layout": "grid",
+      "columns": 4,
+      "cell_aspect": 0.72,
+      "refs": [
+        {
+          "label": "白天外观",
+          "ref": "arch_exterior"
+        },
+        {
+          "label": "厨房图",
+          "ref": "arch_kitchen"
+        },
+        {
+          "label": "室内广角",
+          "ref": "arch_wide"
+        },
+        {
+          "label": "玄关处祥子",
+          "ref": "arch_entrance"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_fable-5.1",
+          "model": "Fable 5.1",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/01_fable-5.1.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            29,
+            443,
+            358,
+            975
+          ],
+          "orig_size": [
+            329,
+            532
+          ],
+          "final_size": [
+            329,
+            532
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "02_gemini-3.8-flash",
+          "model": "Gemini 3.8 Flash",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/02_gemini-3.8-flash.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            420,
+            490,
+            752,
+            936
+          ],
+          "orig_size": [
+            332,
+            446
+          ],
+          "final_size": [
+            332,
+            446
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "03_gpt-6-astra",
+          "model": "GPT 6 Astra",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/03_gpt-6-astra.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            855,
+            482,
+            1219,
+            960
+          ],
+          "orig_size": [
+            364,
+            478
+          ],
+          "final_size": [
+            364,
+            478
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "04_deepseek-v4.1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "harness": "DSH",
+          "effort": "Max",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/04_deepseek-v4.1-flash.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            1275,
+            477,
+            1663,
+            955
+          ],
+          "orig_size": [
+            388,
+            478
+          ],
+          "final_size": [
+            388,
+            478
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "05_mimo-v2.6-pro",
+          "model": "MiMo V2.6 Pro",
+          "harness": "MiMo Desktop",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/05_mimo-v2.6-pro.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            13,
+            1073,
+            460,
+            1581
+          ],
+          "orig_size": [
+            447,
+            508
+          ],
+          "final_size": [
+            447,
+            508
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "06_gpt-6-sol",
+          "model": "GPT 6 Sol",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/06_gpt-6-sol.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            487,
+            1049,
+            904,
+            1615
+          ],
+          "orig_size": [
+            417,
+            566
+          ],
+          "final_size": [
+            417,
+            566
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "07_opus-5.5",
+          "model": "Opus 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/07_opus-5.5.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            935,
+            1075,
+            1407,
+            1737
+          ],
+          "orig_size": [
+            472,
+            662
+          ],
+          "final_size": [
+            472,
+            662
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "08_m3.1-flash-preview",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/08_m3.1-flash-preview.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            1429,
+            1097,
+            1860,
+            1713
+          ],
+          "orig_size": [
+            431,
+            616
+          ],
+          "final_size": [
+            431,
+            616
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "09_sonnet-5.5",
+          "model": "Sonnet 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/09_sonnet-5.5.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            20,
+            1762,
+            463,
+            2464
+          ],
+          "orig_size": [
+            443,
+            702
+          ],
+          "final_size": [
+            443,
+            702
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "10_gemini-4-argon",
+          "model": "Gemini 4 Argon",
+          "harness": "网页端 Task模式",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/10_gemini-4-argon.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            491,
+            1720,
+            934,
+            2490
+          ],
+          "orig_size": [
+            443,
+            770
+          ],
+          "final_size": [
+            443,
+            770
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "11_deepseek-v41-flash-1017",
+          "model": "DeepSeek-V41-Flash-1017",
+          "harness": "DSH 2.0",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/11_deepseek-v41-flash-1017.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            941,
+            1854,
+            1401,
+            2450
+          ],
+          "orig_size": [
+            460,
+            596
+          ],
+          "final_size": [
+            460,
+            596
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "12_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/12_m3.1-flash.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            1452,
+            1865,
+            1882,
+            2439
+          ],
+          "orig_size": [
+            430,
+            574
+          ],
+          "final_size": [
+            430,
+            574
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "13_kimi-k3.1-pro",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/13_kimi-k3.1-pro.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            9,
+            2581,
+            505,
+            3257
+          ],
+          "orig_size": [
+            496,
+            676
+          ],
+          "final_size": [
+            496,
+            676
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "14_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/14_hy4.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            521,
+            2617,
+            1009,
+            3233
+          ],
+          "orig_size": [
+            488,
+            616
+          ],
+          "final_size": [
+            488,
+            616
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "15_fable-5.2",
+          "model": "Fable 5.2",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "file": "items/q5-1/15_fable-5.2.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            1030,
+            2637,
+            1539,
+            3339
+          ],
+          "orig_size": [
+            509,
+            702
+          ],
+          "final_size": [
+            509,
+            702
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "16_step-5",
+          "model": "Step 5",
+          "harness": "WorkBuddy",
+          "effort": "高 300k",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/16_step-5.png",
+          "source": "题5-1-2026年12月6日.png",
+          "crop_box": [
+            1600,
+            2656,
+            1992,
+            3196
+          ],
+          "orig_size": [
+            392,
+            540
+          ],
+          "final_size": [
+            392,
+            540
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "17_minimax-m4",
+          "model": "MiniMax M4",
+          "harness": "WorkBuddy",
+          "effort": "高 1m",
+          "note": "",
+          "author": "",
+          "file": "items/q5-1/17_minimax-m4.png",
+          "source": "2026年12月6日-minimax-m4/题5-1 A-01_祥子住所平面详图.svg",
+          "crop_box": [
+            60.0,
+            60.85,
+            189.15,
+            237.82
+          ],
+          "orig_size": [
+            1033,
+            1416
+          ],
+          "final_size": [
+            1033,
+            1416
+          ],
+          "ratio_aligned": false
+        }
+      ],
+      "summary_file": "summary/题5-1-建筑平面图-对比图.png"
+    },
+    {
+      "id": "q5-2",
+      "title": "题5-2：丰川祥子住所建筑 3D 模型四视角对照",
+      "subtitle": "原图比例 16:9（600×337）· 各视角已还原至 16:9",
+      "layout": "matrix",
+      "columns": 4,
+      "cell_aspect": 1.7777777777777777,
+      "refs": [
+        {
+          "label": "白天外观",
+          "ref": "arch_exterior"
+        },
+        {
+          "label": "厨房图",
+          "ref": "arch_kitchen"
+        },
+        {
+          "label": "室内广角",
+          "ref": "arch_wide"
+        },
+        {
+          "label": "玄关处祥子",
+          "ref": "arch_entrance"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_gemini-4-argon",
+          "model": "Gemini 4 Argon",
+          "harness": "网页端 Chat模式",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/01_gemini-4-argon_exterior.png",
+              "crop_box": [
+                393,
+                488,
+                1008,
+                828
+              ],
+              "orig_size": [
+                615,
+                340
+              ],
+              "final_size": [
+                615,
+                346
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/01_gemini-4-argon_kitchen.png",
+              "crop_box": [
+                1009,
+                485,
+                1613,
+                829
+              ],
+              "orig_size": [
+                604,
+                344
+              ],
+              "final_size": [
+                612,
+                344
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/01_gemini-4-argon_wide.png",
+              "crop_box": [
+                1614,
+                489,
+                2225,
+                829
+              ],
+              "orig_size": [
+                611,
+                340
+              ],
+              "final_size": [
+                611,
+                344
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/01_gemini-4-argon_entrance.png",
+              "crop_box": [
+                2229,
+                481,
+                2833,
+                833
+              ],
+              "orig_size": [
+                604,
+                352
+              ],
+              "final_size": [
+                626,
+                352
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "02_deepseek-v41-flash-1017",
+          "model": "DeepSeek-V41-Flash-1017",
+          "harness": "DSH 2.0",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/02_deepseek-v41-flash-1017_exterior.png",
+              "crop_box": [
+                398,
+                881,
+                1012,
+                1216
+              ],
+              "orig_size": [
+                614,
+                335
+              ],
+              "final_size": [
+                614,
+                345
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/02_deepseek-v41-flash-1017_kitchen.png",
+              "crop_box": [
+                1013,
+                881,
+                1624,
+                1215
+              ],
+              "orig_size": [
+                611,
+                334
+              ],
+              "final_size": [
+                611,
+                344
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/02_deepseek-v41-flash-1017_wide.png",
+              "crop_box": [
+                1625,
+                882,
+                2221,
+                1218
+              ],
+              "orig_size": [
+                596,
+                336
+              ],
+              "final_size": [
+                597,
+                336
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/02_deepseek-v41-flash-1017_entrance.png",
+              "crop_box": [
+                2223,
+                878,
+                2844,
+                1220
+              ],
+              "orig_size": [
+                621,
+                342
+              ],
+              "final_size": [
+                621,
+                349
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "03_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/03_m3.1-flash_exterior.png",
+              "crop_box": [
+                394,
+                1257,
+                1005,
+                1605
+              ],
+              "orig_size": [
+                611,
+                348
+              ],
+              "final_size": [
+                619,
+                348
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/03_m3.1-flash_kitchen.png",
+              "crop_box": [
+                1005,
+                1261,
+                1617,
+                1601
+              ],
+              "orig_size": [
+                612,
+                340
+              ],
+              "final_size": [
+                612,
+                344
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/03_m3.1-flash_wide.png",
+              "crop_box": [
+                1617,
+                1265,
+                2229,
+                1609
+              ],
+              "orig_size": [
+                612,
+                344
+              ],
+              "final_size": [
+                612,
+                344
+              ],
+              "ratio_aligned": false
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/03_m3.1-flash_entrance.png",
+              "crop_box": [
+                2229,
+                1265,
+                2837,
+                1613
+              ],
+              "orig_size": [
+                608,
+                348
+              ],
+              "final_size": [
+                619,
+                348
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "04_kimi-k3.1-pro",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/04_kimi-k3.1-pro_exterior.png",
+              "crop_box": [
+                391,
+                1661,
+                1006,
+                2004
+              ],
+              "orig_size": [
+                615,
+                343
+              ],
+              "final_size": [
+                615,
+                346
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/04_kimi-k3.1-pro_kitchen.png",
+              "crop_box": [
+                1009,
+                1659,
+                1618,
+                2008
+              ],
+              "orig_size": [
+                609,
+                349
+              ],
+              "final_size": [
+                620,
+                349
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/04_kimi-k3.1-pro_wide.png",
+              "crop_box": [
+                1622,
+                1661,
+                2221,
+                2007
+              ],
+              "orig_size": [
+                599,
+                346
+              ],
+              "final_size": [
+                615,
+                346
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/04_kimi-k3.1-pro_entrance.png",
+              "crop_box": [
+                2229,
+                1660,
+                2847,
+                2005
+              ],
+              "orig_size": [
+                618,
+                345
+              ],
+              "final_size": [
+                618,
+                348
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "05_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/05_hy4_exterior.png",
+              "crop_box": [
+                389,
+                2073,
+                1005,
+                2433
+              ],
+              "orig_size": [
+                616,
+                360
+              ],
+              "final_size": [
+                640,
+                360
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/05_hy4_kitchen.png",
+              "crop_box": [
+                1008,
+                2073,
+                1625,
+                2429
+              ],
+              "orig_size": [
+                617,
+                356
+              ],
+              "final_size": [
+                633,
+                356
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/05_hy4_wide.png",
+              "crop_box": [
+                1625,
+                2069,
+                2227,
+                2421
+              ],
+              "orig_size": [
+                602,
+                352
+              ],
+              "final_size": [
+                626,
+                352
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/05_hy4_entrance.png",
+              "crop_box": [
+                2227,
+                2073,
+                2829,
+                2421
+              ],
+              "orig_size": [
+                602,
+                348
+              ],
+              "final_size": [
+                619,
+                348
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "06_fable-5.2",
+          "model": "Fable 5.2",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@栖于永夜",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/06_fable-5.2_exterior.png",
+              "crop_box": [
+                385,
+                2472,
+                985,
+                2833
+              ],
+              "orig_size": [
+                600,
+                361
+              ],
+              "final_size": [
+                642,
+                361
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/06_fable-5.2_kitchen.png",
+              "crop_box": [
+                994,
+                2469,
+                1600,
+                2830
+              ],
+              "orig_size": [
+                606,
+                361
+              ],
+              "final_size": [
+                642,
+                361
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/06_fable-5.2_wide.png",
+              "crop_box": [
+                1610,
+                2473,
+                2213,
+                2834
+              ],
+              "orig_size": [
+                603,
+                361
+              ],
+              "final_size": [
+                642,
+                361
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/06_fable-5.2_entrance.png",
+              "crop_box": [
+                2219,
+                2472,
+                2825,
+                2833
+              ],
+              "orig_size": [
+                606,
+                361
+              ],
+              "final_size": [
+                642,
+                361
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "07_step-5",
+          "model": "Step 5",
+          "harness": "WorkBuddy",
+          "effort": "高 300k",
+          "note": "",
+          "author": "",
+          "source": "题5-2-2026年12月6日.png",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/07_step-5_exterior.png",
+              "crop_box": [
+                377,
+                2881,
+                985,
+                3249
+              ],
+              "orig_size": [
+                608,
+                368
+              ],
+              "final_size": [
+                654,
+                368
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/07_step-5_kitchen.png",
+              "crop_box": [
+                995,
+                2889,
+                1597,
+                3249
+              ],
+              "orig_size": [
+                602,
+                360
+              ],
+              "final_size": [
+                640,
+                360
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/07_step-5_wide.png",
+              "crop_box": [
+                1605,
+                2889,
+                2205,
+                3253
+              ],
+              "orig_size": [
+                600,
+                364
+              ],
+              "final_size": [
+                647,
+                364
+              ],
+              "ratio_aligned": true
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/07_step-5_entrance.png",
+              "crop_box": [
+                2219,
+                2891,
+                2821,
+                3249
+              ],
+              "orig_size": [
+                602,
+                358
+              ],
+              "final_size": [
+                636,
+                358
+              ],
+              "ratio_aligned": true
+            }
+          ]
+        },
+        {
+          "id": "08_minimax-m4",
+          "model": "MiniMax M4",
+          "harness": "WorkBuddy",
+          "effort": "高 1m",
+          "note": "",
+          "author": "",
+          "source": "2026年12月6日-minimax-m4/题5-2建筑建模/",
+          "views": [
+            {
+              "view": "exterior",
+              "file": "items/q5-2/08_minimax-m4_exterior.png",
+              "crop_box": null,
+              "orig_size": [
+                1280,
+                720
+              ],
+              "final_size": [
+                1280,
+                720
+              ],
+              "ratio_aligned": false
+            },
+            {
+              "view": "kitchen",
+              "file": "items/q5-2/08_minimax-m4_kitchen.png",
+              "crop_box": null,
+              "orig_size": [
+                1280,
+                720
+              ],
+              "final_size": [
+                1280,
+                720
+              ],
+              "ratio_aligned": false
+            },
+            {
+              "view": "wide",
+              "file": "items/q5-2/08_minimax-m4_wide.png",
+              "crop_box": null,
+              "orig_size": [
+                1280,
+                720
+              ],
+              "final_size": [
+                1280,
+                720
+              ],
+              "ratio_aligned": false
+            },
+            {
+              "view": "entrance",
+              "file": "items/q5-2/08_minimax-m4_entrance.png",
+              "crop_box": null,
+              "orig_size": [
+                1280,
+                720
+              ],
+              "final_size": [
+                1280,
+                720
+              ],
+              "ratio_aligned": false
+            }
+          ]
+        }
+      ],
+      "summary_file": "summary/题5-2-建筑3D四视角-对比图.png"
+    },
+    {
+      "id": "q6",
+      "title": "题6：千早爱音手势 3D 建模",
+      "subtitle": "保留各模型原始截图比例 · 统一网格对齐展示",
+      "layout": "grid",
+      "columns": 4,
+      "cell_aspect": 1.6,
+      "refs": [
+        {
+          "label": "原图（千早爱音手势图）",
+          "ref": "gesture"
+        }
+      ],
+      "items": [
+        {
+          "id": "01_gpt-6-astra",
+          "model": "GPT 6 Astra",
+          "harness": "",
+          "effort": "极高",
+          "note": "",
+          "author": "",
+          "file": "items/q6/01_gpt-6-astra.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            0,
+            414,
+            347,
+            583
+          ],
+          "orig_size": [
+            347,
+            169
+          ],
+          "final_size": [
+            347,
+            169
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "02_gpt-6-sol",
+          "model": "GPT 6 Sol",
+          "harness": "UltraCode",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q6/02_gpt-6-sol.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            351,
+            431,
+            777,
+            693
+          ],
+          "orig_size": [
+            426,
+            262
+          ],
+          "final_size": [
+            426,
+            262
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "03_opus-5.5",
+          "model": "Opus 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q6/03_opus-5.5.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            797,
+            421,
+            1225,
+            693
+          ],
+          "orig_size": [
+            428,
+            272
+          ],
+          "final_size": [
+            428,
+            272
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "04_m3.1-flash-preview",
+          "model": "M3.1-Flash-Preview",
+          "harness": "MiniMax Code",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q6/04_m3.1-flash-preview.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            1233,
+            421,
+            1673,
+            693
+          ],
+          "orig_size": [
+            440,
+            272
+          ],
+          "final_size": [
+            440,
+            272
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "05_sonnet-5.5",
+          "model": "Sonnet 5.5",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q6/05_sonnet-5.5.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            7,
+            769,
+            481,
+            987
+          ],
+          "orig_size": [
+            474,
+            218
+          ],
+          "final_size": [
+            474,
+            218
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "06_gpt-6.1-sol",
+          "model": "GPT 6.1 Sol",
+          "harness": "",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q6/06_gpt-6.1-sol.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            485,
+            755,
+            1041,
+            988
+          ],
+          "orig_size": [
+            556,
+            233
+          ],
+          "final_size": [
+            556,
+            233
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "07_gemini-4-argon",
+          "model": "Gemini 4 Argon",
+          "harness": "网页端 Task模式",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q6/07_gemini-4-argon.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            1053,
+            765,
+            1545,
+            1033
+          ],
+          "orig_size": [
+            492,
+            268
+          ],
+          "final_size": [
+            492,
+            268
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "08_deepseek-v41-flash-1017",
+          "model": "DeepSeek-V41-Flash-1017",
+          "harness": "DSH 2.0",
+          "effort": "max",
+          "note": "",
+          "author": "",
+          "file": "items/q6/08_deepseek-v41-flash-1017.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            5,
+            1115,
+            493,
+            1451
+          ],
+          "orig_size": [
+            488,
+            336
+          ],
+          "final_size": [
+            488,
+            336
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "09_m3.1-flash",
+          "model": "M3.1-Flash",
+          "harness": "MiniMax Code",
+          "effort": "default",
+          "note": "",
+          "author": "",
+          "file": "items/q6/09_m3.1-flash.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            497,
+            1129,
+            1047,
+            1441
+          ],
+          "orig_size": [
+            550,
+            312
+          ],
+          "final_size": [
+            550,
+            312
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "10_kimi-k3.1-pro",
+          "model": "Kimi K3.1 Pro",
+          "harness": "",
+          "effort": "进阶",
+          "note": "",
+          "author": "",
+          "file": "items/q6/10_kimi-k3.1-pro.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            1059,
+            1107,
+            1477,
+            1520
+          ],
+          "orig_size": [
+            418,
+            413
+          ],
+          "final_size": [
+            418,
+            413
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "11_hy4",
+          "model": "Hy4",
+          "harness": "WorkBuddy",
+          "effort": "",
+          "note": "",
+          "author": "",
+          "file": "items/q6/11_hy4.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            9,
+            1561,
+            501,
+            1841
+          ],
+          "orig_size": [
+            492,
+            280
+          ],
+          "final_size": [
+            492,
+            280
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "12_gpt-6.2-sol-v1",
+          "model": "GPT 6.2 Sol",
+          "harness": "Codex",
+          "effort": "max",
+          "note": "初版",
+          "author": "@吕雷达",
+          "file": "items/q6/12_gpt-6.2-sol-v1.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            509,
+            1565,
+            1001,
+            1829
+          ],
+          "orig_size": [
+            492,
+            264
+          ],
+          "final_size": [
+            492,
+            264
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "13_gpt-6.2-sol-nosubagent",
+          "model": "GPT 6.2 Sol",
+          "harness": "Codex",
+          "effort": "max",
+          "note": "禁用subagent",
+          "author": "@吕雷达",
+          "file": "items/q6/13_gpt-6.2-sol-nosubagent.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            1017,
+            1565,
+            1493,
+            1833
+          ],
+          "orig_size": [
+            476,
+            268
+          ],
+          "final_size": [
+            476,
+            268
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "14_gpt-6.2-astra",
+          "model": "GPT 6.2 Astra",
+          "harness": "",
+          "effort": "",
+          "note": "",
+          "author": "@吕雷达",
+          "file": "items/q6/14_gpt-6.2-astra.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            5,
+            1927,
+            459,
+            2195
+          ],
+          "orig_size": [
+            454,
+            268
+          ],
+          "final_size": [
+            454,
+            268
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "15_step-5",
+          "model": "Step 5",
+          "harness": "AI Studio",
+          "effort": "高",
+          "note": "",
+          "author": "",
+          "file": "items/q6/15_step-5.png",
+          "source": "题6-2026年12月6日.png",
+          "crop_box": [
+            463,
+            1943,
+            795,
+            2189
+          ],
+          "orig_size": [
+            332,
+            246
+          ],
+          "final_size": [
+            332,
+            246
+          ],
+          "ratio_aligned": false
+        },
+        {
+          "id": "16_minimax-m4",
+          "model": "MiniMax M4",
+          "harness": "WorkBuddy",
+          "effort": "高 1m",
+          "note": "",
+          "author": "",
+          "file": "items/q6/16_minimax-m4.png",
+          "source": "2026年12月6日-minimax-m4/题6.png",
+          "crop_box": null,
+          "orig_size": [
+            912,
+            463
+          ],
+          "final_size": [
+            912,
+            463
+          ],
+          "ratio_aligned": false
+        }
+      ],
+      "summary_file": "summary/题6-手势3D建模-对比图.png"
+    }
+  ]
+}
